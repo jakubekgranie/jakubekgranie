@@ -13,7 +13,7 @@ I also am known as <strong>starstruck</strong> and have referred to myself as <b
 <div align="center" title="this is me irl"><img width="170px" height="170px" src="stuff/car-devouring.gif" alt="car">&nbsp;&nbsp;<img width="170px" height="170px" src="stuff/car-being-car.gif"><br><img width="170px" height="170px" src="stuff/meirl.gif">&nbsp;&nbsp;<img width="170px" height="170px" src="stuff/true-car.gif"></div>
 <hr>
 <h2 align="center">✧ >> What's new and what's not!</h2>
-I am currently <b>working on my very own webisite - <a href="https://starstruck.network">starstruck.network</a></b>. Watch it grow everyday!
+I am currently <b>working on my very own webisite - starstruck.network. Watch it grow everyday!
 <br>
 <br>
 <div align="center"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jakubekgranie&repo=starstruck.network&theme=aura"></div>
